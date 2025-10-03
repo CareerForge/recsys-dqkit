@@ -1,0 +1,10 @@
+suite: pretrain_default
+overrides:
+  CohortSliceMetricsCheck:
+    user_slices: []
+    item_slices: ["category"]
+    interaction_slices: ["event_type"]
+  ProfileDriftMonitorCheck:
+    categorical_cols: ["event_type"]
+    numeric_cols: []
+    freq: "W"

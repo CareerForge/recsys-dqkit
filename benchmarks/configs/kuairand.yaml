@@ -1,0 +1,12 @@
+suite: pretrain_default
+overrides:
+  IPSReadinessCheck:
+    propensity_cols: ["propensity"]
+    position_cols: ["position"]
+  CohortSliceMetricsCheck:
+    interaction_slices: ["position"]
+    positive_event_types: ["click"]
+  ProfileDriftMonitorCheck:
+    categorical_cols: ["event_type"]
+    numeric_cols: []
+    freq: "D"

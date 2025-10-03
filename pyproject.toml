@@ -1,0 +1,33 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rqcheck"
+version = "0.1.0"
+description = "Pandas-first data quality checks for recommender systems"
+readme = "README.md"
+authors = [{name = "Your Name", email = "you@example.com"}]
+requires-python = ">=3.9"
+dependencies = [
+  "pandas>=1.5",
+  "numpy>=1.22",
+  "jinja2>=3.1",
+]
+optional-dependencies.dev = [
+  "pytest>=7.4",
+  "pytest-cov>=4.1",
+  "black>=24.0",
+  "ruff>=0.6.0",
+  "mypy>=1.8",
+  "types-PyYAML",
+]
+
+[project.scripts]
+rqcheck = "rqcheck.cli:main"
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I"]
+ignore = []

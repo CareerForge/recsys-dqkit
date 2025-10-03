@@ -1,0 +1,10 @@
+suite: pretrain_default
+overrides:
+  CohortSliceMetricsCheck:
+    user_slices: []
+    item_slices: ["genres"]
+    interaction_slices: []
+  ProfileDriftMonitorCheck:
+    categorical_cols: []
+    numeric_cols: ["rating"]
+    freq: "M"

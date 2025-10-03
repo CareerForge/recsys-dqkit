@@ -1,0 +1,145 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "rqcheck config",
+  "type": "object",
+  "properties": {
+    "users": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "items": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "interactions": {
+      "type": "string"
+    },
+    "impressions": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "suite": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "overrides": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "out": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "strict": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "fail-on": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ignore": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "only": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "skip": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ci-gate": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "row-sample": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "user-sample": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "time-start": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "time-end": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "random-state": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "user-id-col": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "item-id-col": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "timestamp-col": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "event-type-col": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "interactions"
+  ]
+}
